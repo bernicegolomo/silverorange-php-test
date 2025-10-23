@@ -12,4 +12,4 @@ if ($requestedFile !== false && is_file($requestedFile)) {
 }
 
 // Otherwise forward the request to the app front controller
-require __DIR__ . '/src/index.php';
+require __DIR__ . '/src/index.php'; 

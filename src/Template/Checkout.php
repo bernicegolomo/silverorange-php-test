@@ -97,7 +97,7 @@ class Checkout extends Layout
                                         </div>
                                     </div>
                                 </div>
-                                <div class="form-field form-field--required">
+                                <div class="form-field form-field--required"> 
                                     <label class="form-field__label" for="billing_address_line2">Line 2 <small>(optional)</small></label>
                                     <div class="form-field__contents">
                                         <div class="textarea__container">
