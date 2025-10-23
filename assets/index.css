@@ -9,11 +9,12 @@ html {
 }
 
 body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   display: flex;
   flex-direction: column;
   padding: 0;
   margin: 0;
-  font-family: sans-serif;
+  /*font-family: sans-serif;*/
   color: #444;
   min-height: 100vh;
 }
@@ -64,6 +65,7 @@ main {
   margin: 0 0 1rem;
 }
 
+
 .form-field {
   padding: 0.5rem 0;
 }
@@ -111,3 +113,128 @@ main {
   border-bottom: 1px solid #eee;
   padding: 0.5rem;
 }
+
+/* Style for Task 1 */
+
+/* summary table and it's DIV container*/
+.frame__contents{
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 32px;
+  margin: 10px auto;
+}
+
+table th{
+  text-align: left;
+}
+
+/* product thumbnail */
+.order-summary { position: relative; }
+
+/* container for thumbnail */
+.order_product {
+  width: 60px;             
+  height: 60px;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06); 
+  background: #f0f0f0;
+}
+
+.order_product > a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+}
+
+/* image fits the container */
+.order_product img.product_thumbnail {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;   
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);    
+}
+
+/* Fieldset styling */
+.form-fieldset {
+    border: 1px solid #ccc;       /* Light border around group */
+    border-radius: 8px;           /* Rounded corners */
+    padding: 16px 20px;           /* Inner spacing */
+    margin-bottom: 20px;          /* Space below the group */
+    background-color: #f9f9f9;    /* Subtle background for grouping */
+}
+
+/* Legend styling */
+.form-fieldset > legend {
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 0 8px;
+    color: #666;
+}
+
+/* inline checkbox + label */
+.form-field--inline {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  line-height: 1.4;
+}
+
+/* Checkbox styling */
+.form-field--inline .entry[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #005fa3; 
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* Label text */
+.form-field--inline .form-field__label {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #444;
+  cursor: pointer;
+}
+
+/* adding visual change when checkbox is checked */
+.form-field--inline .entry[type="checkbox"]:checked + .form-field__label {
+  text-shadow: 0 0 2px rgba(0, 116, 217, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+/* center submit button */
+.form-field__contents--center {
+  display: flex;
+  justify-content: center;
+}
+
+/* submit button visual */
+.btn-primary {
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: #0078d4; 
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #005fa3;
+}
+
+.btn-primary.entry {
+  line-height: 1;
+  font-size: 1rem;
+}
+

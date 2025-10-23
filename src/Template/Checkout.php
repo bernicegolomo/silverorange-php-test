@@ -28,7 +28,13 @@ class Checkout extends Layout
                                 </thead>
                                 <tbody>
                                     <tr>
-                                        <td>Product Thumbnail</td>
+                                        <td>
+                                            <div class="order_product">
+                                                <a href="/highres-assets/product.jpg" target="_blank" rel="noopener noreferrer">
+                                                    <img src="/highres-assets/product.jpg" class="product_thumbnail" alt="Product Thumbnail" aria-hidden="true">
+                                                </a>
+                                            </div>
+                                        </td>
                                         <td>Lorem Widget</td>
                                         <td>1</td>
                                     </tr>
@@ -81,14 +87,25 @@ class Checkout extends Layout
                                     <input type="text" name="billing_address_last_name" id="billing_address_last_name" class="entry" value="Gauthier" size="17" maxlength="255" />
                                 </div>
                             </div>
-                            <div class="form-field form-field--required">
-                                <label class="form-field__label" for="billing_address_line1">Street Address: <span class="form-field__label-required"> (required)</span></label>
-                                <div class="form-field__contents">
-                                    <div class="textarea__container">
-                                        <textarea name="billing_address_line1" id="billing_address_line1" class="textarea" rows="2" cols="35"></textarea>
+                            <fieldset class="form-fieldset">
+                                <legend>Street Address</legend>
+                                <div class="form-field form-field--required">
+                                    <label class="form-field__label" for="billing_address_line1">Line 1: <span class="form-field__label-required"> (required)</span></label>
+                                    <div class="form-field__contents">
+                                        <div class="textarea__container">
+                                            <input type="text" name="billing_addess_line1" id="billing_address_line1" class="entry" value="" size="50" maxlength="255" required/>
+                                        </div>
                                     </div>
                                 </div>
-                            </div>
+                                <div class="form-field form-field--required">
+                                    <label class="form-field__label" for="billing_address_line2">Line 2 <small>(optional)</small></label>
+                                    <div class="form-field__contents">
+                                        <div class="textarea__container">
+                                            <input type="text" name="billing_addess_line2" id="billing_address_line2" class="entry" value="" size="50" maxlength="255"/>
+                                        </div>
+                                    </div>
+                                </div>
+                            </fieldset>
                             <div class="form-field form-field--required">
                                 <label class="form-field__label" for="billing_address_city">City: <span class="form-field__label-required"> (required)</span></label>
                                 <div class="form-field__contents">
@@ -101,6 +118,21 @@ class Checkout extends Layout
                                     <input type="text" name="billing_address_postalcode" id="billing_address_postalcode" class="entry entry--postal-code" value="" size="10" maxlength="50" />
                                 </div>
                             </div>
+
+                            <div class="form-field form-field--inline">
+                                <input type="checkbox" id="rise_and_shine" name="rise_and_shine" class="entry" value="1" />
+                                <label class="form-field__label" for="rise_and_shine">
+                                    With our “Rise & Shine” beta program, you get early access to new features,
+                                    but they may not always work perfectly. You can change your beta preference at any time after you join.
+                                </label>
+                            </div>
+                            
+                            <div class="form-field">
+                                <div class="form-field__contents form-field__contents--center">
+                                    <button type="submit" class="entry btn-primary">Place Order</button>
+                                </div>
+                            </div>
+                            
                         </div>
                     </div>
                 </form>
