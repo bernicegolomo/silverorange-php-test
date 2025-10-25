@@ -238,3 +238,85 @@ table th{
   font-size: 1rem;
 }
 
+
+/* Styles for Task 2: PostIndex & PostDetails*/
+
+/*Posts Section*/
+main.posts-index {
+    max-width: 1000px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.posts-index h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #427dae; 
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: 0.5px;
+}
+
+/*Grid Layout*/
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.8rem;
+}
+
+/*Post Card*/
+.post-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+/*Post Title*/
+.post-card h2 {
+    font-size: 1.3rem;
+    color: #427dae;
+    margin: 0 0 0.6rem;
+    line-height: 1.4;
+    transition: color 0.2s ease;
+}
+
+.post-card-link {
+    text-decoration: none;
+}
+
+.post-card-link:hover h2 {
+    color: #2d5b91;
+}
+
+/*Meta Info (Author and Date)*/
+.post-card-meta {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.5rem;
+    margin-bottom: 1em;
+}
+
+.post-card-meta span {
+    font-weight: 500;
+}
+
+.post-card-meta time {
+    font-style: italic;
+    color: #555;
+}
+
+/*Empty Message (Fallback)*/
+.posts-index p {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #777;
+    margin-top: 2rem;
+}
