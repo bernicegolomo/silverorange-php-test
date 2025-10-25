@@ -9,4 +9,10 @@ class Context
     public string $title = '';
 
     public string $content = '';
+
+    //Fetch all posts
+    public array $posts = [];
+
+    //Fetch single post
+    public $post = null;
 }
